@@ -1,0 +1,38 @@
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: shopee_postgres
+    environment:
+      POSTGRES_USER: shopee_user
+      POSTGRES_PASSWORD: shopee_password
+      POSTGRES_DB: shopee_sentiment
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: always
+
+  redis:
+    image: redis:7-alpine
+    container_name: shopee_redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis_data:/data
+    restart: always
+
+  qdrant:
+    image: qdrant/qdrant:v1.9.0
+    container_name: shopee_qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: always
+
+volumes:
+  postgres_data:
+  redis_data:
+  qdrant_data:

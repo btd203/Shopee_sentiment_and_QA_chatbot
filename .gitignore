@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Environments & Secrets
+.env
+backend/.env
+dashboard/.env
+.venv/
+venv/
+ENV/
+env/
+
+# Project configuration & IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Docker / Local Database storage
+pg_data/
+qdrant_storage/
+
+# AI Model Weights (Too large for GitHub)
+backend/app/models/phobert_weights/
+*.safetensors
+*.bin
+
+# HAR Crawled Files
+*.har
+backend/*.har
+dashboard/*.har
+
+# Deployment & Project Implementation Documentation MD Files
+DATA_SCHEMA.md
+IMPLEMENTATION_PLAN.md
+PHASE_1_TRAINING.md
+PHASE_2_EXTENSION.md
+PHASE_3.5_HANDOFF.md
+PHASE_3_BACKEND.md
+PHASE_3_HANDOFF.md
+PHASE_4_DOCUMENTATION_VI.md
+PHASE_4_HANDOFF.md
+PHASE_4_RAG.md
+PHASE_5_DASHBOARD.md
+PROJECT_CONTEXT.md
+walkthrough.md
+implementation_plan.md
+task.md
